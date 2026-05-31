@@ -1,570 +1,388 @@
 :root{
---accent:#0b6df0;
---accent-dark:#054db3;
---muted:#6b7280;
---radius:14px;
+    --accent:#0b6df0;
+    --accent-dark:#054db3;
+    --muted:#6b7280;
+    --radius:14px;
 }
 
-/* =========================
-RESET
-========================= */
-
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
 html{
-scroll-behavior:smooth;
+    scroll-behavior:smooth;
 }
 
 body{
-font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-line-height:1.6;
-color:#0b1726;
-
-```
-background:
-    linear-gradient(
-        rgba(255,255,255,.15),
-        rgba(255,255,255,.15)
-    ),
-    url("bg-financecredora.jpg")
-    center center/cover fixed no-repeat;
-
-min-height:100vh;
-```
-
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    line-height:1.6;
+    color:#0b1726;
+    background:
+        linear-gradient(
+            rgba(255,255,255,.15),
+            rgba(255,255,255,.15)
+        ),
+        url("bg-financecredora.jpg")
+        center center/cover fixed no-repeat;
+    min-height:100vh;
 }
 
 a{
-text-decoration:none;
+    text-decoration:none;
 }
 
 img{
-max-width:100%;
-display:block;
+    max-width:100%;
+    display:block;
 }
-
-/* =========================
-WRAPPER
-========================= */
 
 .wrap{
-max-width:1100px;
-margin:auto;
-padding:20px;
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
 }
 
-/* =========================
-HEADER
-========================= */
+/* Header */
 
 header{
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:20px;
-flex-wrap:wrap;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
 }
 
 .brand{
-display:flex;
-align-items:center;
-gap:12px;
+    display:flex;
+    align-items:center;
+    gap:12px;
 }
 
 .logo{
-width:65px;
-height:65px;
+    width:65px;
+    height:65px;
 }
 
 .logo img{
-width:100%;
-height:100%;
-object-fit:contain;
+    width:100%;
+    height:100%;
+    object-fit:contain;
 }
 
 h1{
-font-size:24px;
+    font-size:24px;
 }
 
 .tiny{
-font-size:13px;
+    font-size:13px;
 }
 
 .muted{
-color:var(--muted);
+    color:var(--muted);
 }
 
-/* =========================
-WHATSAPP BUTTON
-========================= */
+/* WhatsApp Button */
 
 .dm-btn{
-display:flex;
-align-items:center;
-gap:8px;
-
-```
-padding:12px 18px;
-
-border-radius:50px;
-
-background:#25D366;
-color:#fff;
-
-font-weight:700;
-
-box-shadow:
-    0 6px 18px rgba(37,211,102,.25);
-
-transition:.3s;
-```
-
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:12px 18px;
+    border-radius:50px;
+    background:#25D366;
+    color:#fff;
+    font-weight:700;
+    box-shadow:0 6px 18px rgba(37,211,102,.25);
+    transition:.3s;
 }
 
 .dm-btn:hover{
-transform:translateY(-2px);
-box-shadow:
-0 8px 24px rgba(37,211,102,.35);
+    transform:translateY(-2px);
+    box-shadow:0 8px 24px rgba(37,211,102,.35);
 }
 
 .dm-icon{
-width:22px;
-height:22px;
+    width:22px;
+    height:22px;
 }
 
-/* =========================
-HERO
-========================= */
+/* Hero */
 
 .hero{
-margin-top:25px;
-
-```
-padding:30px;
-
-border-radius:var(--radius);
-
-display:flex;
-gap:24px;
-flex-wrap:wrap;
-align-items:center;
-
-background:rgba(255,255,255,.35);
-
-backdrop-filter:blur(16px);
--webkit-backdrop-filter:blur(16px);
-
-box-shadow:
-    0 20px 50px rgba(0,0,0,.08);
-```
-
+    margin-top:25px;
+    padding:30px;
+    border-radius:var(--radius);
+    display:flex;
+    gap:24px;
+    flex-wrap:wrap;
+    align-items:center;
+    background:rgba(255,255,255,.35);
+    backdrop-filter:blur(16px);
+    -webkit-backdrop-filter:blur(16px);
+    box-shadow:0 20px 50px rgba(0,0,0,.08);
 }
 
 .hero-left{
-flex:1;
-min-width:280px;
+    flex:1;
+    min-width:280px;
 }
 
 .hero-right{
-width:320px;
-display:flex;
-flex-direction:column;
-gap:12px;
+    width:320px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
 }
 
 .eyebrow{
-display:inline-block;
-
-```
-padding:6px 12px;
-
-border-radius:999px;
-
-background:rgba(255,255,255,.75);
-
-color:var(--accent);
-
-font-size:12px;
-font-weight:700;
-```
-
+    display:inline-block;
+    padding:6px 12px;
+    border-radius:999px;
+    background:rgba(255,255,255,.75);
+    color:var(--accent);
+    font-size:12px;
+    font-weight:700;
 }
 
 h2{
-margin-top:12px;
-font-size:34px;
+    margin-top:12px;
+    font-size:34px;
 }
 
 .lead{
-margin-top:10px;
-color:#374151;
+    margin-top:10px;
+    color:#374151;
 }
 
-/* =========================
-OFFER CHIPS
-========================= */
+/* Chips */
 
 .offer{
-margin-top:15px;
-
-```
-display:flex;
-flex-wrap:wrap;
-gap:12px;
-```
-
+    margin-top:15px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
 }
 
 .chip{
-background:#fff;
-
-```
-padding:10px 14px;
-
-border-radius:10px;
-
-font-weight:700;
-
-box-shadow:
-    0 6px 18px rgba(0,0,0,.05);
-```
-
+    background:#fff;
+    padding:10px 14px;
+    border-radius:10px;
+    font-weight:700;
+    box-shadow:0 6px 18px rgba(0,0,0,.05);
 }
 
 .chip.important{
-border-left:4px solid #ff3b30;
+    border-left:4px solid #ff3b30;
 }
 
-/* =========================
-SERVICE LIST
-========================= */
+/* Services */
 
 .list{
-margin-top:18px;
-
-```
-display:grid;
-grid-template-columns:repeat(2,1fr);
-
-gap:12px;
-```
-
+    margin-top:18px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
 }
 
 .list div{
-background:#fff;
-
-```
-padding:12px;
-
-border-radius:10px;
-
-font-weight:600;
-
-box-shadow:
-    0 6px 18px rgba(0,0,0,.05);
-```
-
+    background:#fff;
+    padding:12px;
+    border-radius:10px;
+    font-weight:600;
+    box-shadow:0 6px 18px rgba(0,0,0,.05);
 }
 
-/* =========================
-INFO BOX
-========================= */
+/* Info */
 
 .info-row{
-margin-top:18px;
-
-```
-display:flex;
-flex-wrap:wrap;
-gap:12px;
-```
-
+    margin-top:18px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
 }
 
 .info{
-flex:1;
-
-```
-min-width:220px;
-
-padding:14px;
-
-border-radius:10px;
-
-background:rgba(255,255,255,.85);
-
-box-shadow:
-    0 6px 18px rgba(0,0,0,.05);
-```
-
+    flex:1;
+    min-width:220px;
+    padding:14px;
+    border-radius:10px;
+    background:rgba(255,255,255,.85);
+    box-shadow:0 6px 18px rgba(0,0,0,.05);
 }
 
-/* =========================
-POSTER
-========================= */
+/* Poster */
 
 .poster{
-overflow:hidden;
-
-```
-border-radius:12px;
-
-box-shadow:
-    0 12px 28px rgba(0,0,0,.12);
-```
-
+    overflow:hidden;
+    border-radius:12px;
+    box-shadow:0 12px 28px rgba(0,0,0,.12);
 }
 
 .poster img{
-width:100%;
+    width:100%;
 }
 
-/* =========================
-WHATSAPP BADGE
-========================= */
+/* Badge */
 
 .wh-badge{
-display:flex;
-justify-content:center;
-align-items:center;
-
-```
-padding:10px 14px;
-
-border-radius:999px;
-
-background:#25D366;
-color:#fff;
-
-font-weight:700;
-```
-
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:10px 14px;
+    border-radius:999px;
+    background:#25D366;
+    color:#fff;
+    font-weight:700;
 }
 
-/* =========================
-DIVIDER
-========================= */
+/* Divider */
 
 .divider{
-margin:30px 0;
-
-```
-height:1px;
-
-background:
-    linear-gradient(
+    margin:30px 0;
+    height:1px;
+    background:linear-gradient(
         90deg,
         transparent,
         #ddd,
         transparent
     );
-```
-
 }
 
-/* =========================
-CONTACT
-========================= */
+/* Contact */
 
 .address{
-margin-top:10px;
-
-```
-display:inline-block;
-
-padding:12px;
-
-border-radius:10px;
-
-background:rgba(255,255,255,.75);
-```
-
+    margin-top:10px;
+    display:inline-block;
+    padding:12px;
+    border-radius:10px;
+    background:rgba(255,255,255,.75);
 }
 
-/* =========================
-FOOTER
-========================= */
+/* Footer */
 
 footer{
-margin-top:30px;
-
-```
-display:flex;
-justify-content:space-between;
-gap:10px;
-
-flex-wrap:wrap;
-```
-
+    margin-top:30px;
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    flex-wrap:wrap;
 }
 
 footer .tiny{
-padding:6px 10px;
-
-```
-border-radius:999px;
-
-background:rgba(255,255,255,.7);
-```
-
+    padding:6px 10px;
+    border-radius:999px;
+    background:rgba(255,255,255,.7);
 }
 
-/* =========================
-REVEAL EFFECT
-========================= */
+/* Animation */
 
 .reveal{
-opacity:0;
-transform:translateY(20px);
-transition:.6s ease;
+    opacity:0;
+    transform:translateY(20px);
+    transition:.6s ease;
 }
 
 .reveal.show{
-opacity:1;
-transform:none;
+    opacity:1;
+    transform:none;
 }
 
-/* =========================
-FLOATING WHATSAPP
-========================= */
+/* Floating WhatsApp */
 
 .wh-float{
-position:fixed;
-
-```
-right:20px;
-bottom:20px;
-
-width:62px;
-height:62px;
-
-border-radius:50%;
-
-background:#25D366;
-
-display:flex;
-align-items:center;
-justify-content:center;
-
-box-shadow:
-    0 10px 25px rgba(0,0,0,.25);
-
-z-index:9999;
-
-animation:pulse 2.2s infinite;
-```
-
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:62px;
+    height:62px;
+    border-radius:50%;
+    background:#25D366;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+    z-index:9999;
+    animation:pulse 2.2s infinite;
 }
 
 .wh-float img{
-width:34px;
+    width:34px;
 }
 
 @keyframes pulse{
-
-```
-0%{
-    box-shadow:
-    0 0 0 0 rgba(37,211,102,.55);
+    0%{
+        box-shadow:0 0 0 0 rgba(37,211,102,.55);
+    }
+    70%{
+        box-shadow:0 0 0 18px rgba(37,211,102,0);
+    }
+    100%{
+        box-shadow:0 0 0 0 rgba(37,211,102,0);
+    }
 }
 
-70%{
-    box-shadow:
-    0 0 0 18px rgba(37,211,102,0);
-}
-
-100%{
-    box-shadow:
-    0 0 0 0 rgba(37,211,102,0);
-}
-```
-
-}
-
-/* =========================
-DEVELOPER CREDIT
-========================= */
+/* Developer Badge */
 
 .dev-badge{
-position:fixed;
-
-```
-left:20px;
-bottom:20px;
-
-padding:8px 14px;
-
-border-radius:12px;
-
-background:rgba(255,255,255,.7);
-
-backdrop-filter:blur(8px);
-
-font-size:13px;
-font-weight:600;
-
-box-shadow:
-    0 8px 20px rgba(0,0,0,.12);
-
-z-index:9998;
-```
-
+    position:fixed;
+    left:20px;
+    bottom:20px;
+    padding:8px 14px;
+    border-radius:12px;
+    background:rgba(255,255,255,.7);
+    backdrop-filter:blur(8px);
+    font-size:13px;
+    font-weight:600;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+    z-index:9998;
 }
 
-/* =========================
-MOBILE
-========================= */
+/* Mobile */
 
 @media(max-width:768px){
 
-```
-header{
-    flex-direction:column;
-    text-align:center;
-}
+    header{
+        flex-direction:column;
+        text-align:center;
+    }
 
-.brand{
-    justify-content:center;
-}
+    .brand{
+        justify-content:center;
+    }
 
-.dm-btn{
-    width:100%;
-    justify-content:center;
-}
+    .dm-btn{
+        width:100%;
+        justify-content:center;
+    }
 
-.hero{
-    padding:20px;
-}
+    .hero{
+        padding:20px;
+    }
 
-.hero-right{
-    width:100%;
-}
+    .hero-right{
+        width:100%;
+    }
 
-.list{
-    grid-template-columns:1fr;
-}
+    .list{
+        grid-template-columns:1fr;
+    }
 
-footer{
-    justify-content:center;
-    text-align:center;
-}
+    footer{
+        justify-content:center;
+        text-align:center;
+    }
 
-.dev-badge{
-    position:static;
-    display:block;
-    margin:20px auto;
-    width:max-content;
-}
+    .dev-badge{
+        position:static;
+        display:block;
+        width:max-content;
+        margin:20px auto;
+    }
 
-.wh-float{
-    right:15px;
-    bottom:15px;
-}
-```
-
+    .wh-float{
+        right:15px;
+        bottom:15px;
+    }
 }
