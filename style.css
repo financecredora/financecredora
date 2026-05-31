@@ -4,6 +4,9 @@
   --muted:#4b5563;
   --card:#ffffff;
   --radius:14px;
+  --gold:#c8973a;
+  --gold-light:#f0c060;
+  --warn-bg:#1a0e00;
 }
 
 /* ===========================
@@ -37,7 +40,7 @@ body{
 .wrap{
   max-width:1100px;
   margin:auto;
-  padding:20px;
+  padding:20px 20px 80px;
 }
 
 /* ===========================
@@ -124,7 +127,7 @@ h1{
 
   display:flex;
   gap:24px;
-  align-items:center;
+  align-items:flex-start;
   flex-wrap:wrap;
 
   background:rgba(255,255,255,.35);
@@ -140,10 +143,11 @@ h1{
 }
 
 .hero-right{
-  width:320px;
+  width:280px;
   display:flex;
   flex-direction:column;
-  gap:12px;
+  gap:14px;
+  align-items:center;
 }
 
 .eyebrow{
@@ -212,17 +216,6 @@ h2{
   box-shadow:0 6px 18px rgba(0,0,0,.05);
 }
 
-.poster{
-  overflow:hidden;
-  border-radius:12px;
-  box-shadow:0 12px 28px rgba(0,0,0,.12);
-}
-
-.poster img{
-  width:100%;
-  display:block;
-}
-
 /* ===========================
    INFO BOXES
 =========================== */
@@ -253,6 +246,41 @@ h2{
 }
 
 /* ===========================
+   TRUST BADGE
+=========================== */
+
+.trust-badge{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+
+  width:130px;
+  height:130px;
+
+  border-radius:50%;
+
+  background:linear-gradient(135deg,#0b2a6e,#0b6df0);
+  color:#fff;
+
+  box-shadow:0 12px 32px rgba(11,109,240,.35);
+  text-align:center;
+}
+
+.trust-num{
+  font-size:28px;
+  font-weight:800;
+  line-height:1;
+}
+
+.trust-label{
+  font-size:11px;
+  font-weight:600;
+  margin-top:4px;
+  opacity:.85;
+}
+
+/* ===========================
    WHATSAPP BADGE
 =========================== */
 
@@ -260,16 +288,84 @@ h2{
   display:inline-flex;
   align-items:center;
   justify-content:center;
+  gap:8px;
 
   background:#25D366;
   color:#fff;
 
   text-decoration:none;
 
-  padding:10px 14px;
+  padding:12px 20px;
   border-radius:999px;
 
   font-weight:700;
+  font-size:15px;
+
+  box-shadow:0 6px 20px rgba(37,211,102,.30);
+  transition:.3s;
+  width:100%;
+}
+
+.wh-badge:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 24px rgba(37,211,102,.45);
+}
+
+/* ===========================
+   CARD NETWORKS
+=========================== */
+
+.networks{
+  width:100%;
+  background:rgba(255,255,255,.8);
+  border-radius:12px;
+  padding:12px;
+  text-align:center;
+  box-shadow:0 6px 18px rgba(0,0,0,.05);
+}
+
+.networks-label{
+  font-size:11px;
+  font-weight:700;
+  color:var(--muted);
+  margin-bottom:8px;
+  text-transform:uppercase;
+  letter-spacing:.05em;
+}
+
+.networks-logos{
+  display:flex;
+  gap:8px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.net-chip{
+  padding:5px 10px;
+  border-radius:6px;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.02em;
+}
+
+.net-chip.visa{
+  background:#1a1f71;
+  color:#fff;
+}
+
+.net-chip.rupay{
+  background:#f78f1e;
+  color:#fff;
+}
+
+.net-chip.master{
+  background:#eb001b;
+  color:#fff;
+}
+
+.net-chip.diners{
+  background:#004b87;
+  color:#fff;
 }
 
 /* ===========================
@@ -277,7 +373,7 @@ h2{
 =========================== */
 
 .divider{
-  margin:25px 0;
+  margin:28px 0;
   height:1px;
 
   background:
@@ -290,13 +386,229 @@ h2{
 }
 
 /* ===========================
-   ADDRESS
+   RATES SECTION
 =========================== */
+
+.rates-section{
+  background:linear-gradient(135deg,#0b1726,#0b2a6e);
+  border-radius:var(--radius);
+  padding:32px;
+  color:#fff;
+}
+
+.rates-eyebrow{
+  display:inline-block;
+  background:rgba(200,151,58,.20);
+  border:1px solid var(--gold);
+  color:var(--gold-light);
+  font-size:12px;
+  font-weight:700;
+  padding:5px 14px;
+  border-radius:50px;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+}
+
+.rates-header{
+  margin-bottom:24px;
+}
+
+.rates-header h3{
+  font-size:26px;
+  margin-top:10px;
+  color:#fff;
+}
+
+.rates-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+  margin-bottom:24px;
+}
+
+.rate-card{
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(200,151,58,.3);
+  border-radius:12px;
+  padding:24px;
+  text-align:center;
+}
+
+.rate-range{
+  font-size:13px;
+  color:var(--gold-light);
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+}
+
+.rate-pct{
+  font-size:52px;
+  font-weight:900;
+  color:#fff;
+  line-height:1.1;
+  margin:8px 0 4px;
+}
+
+.rate-sub{
+  font-size:12px;
+  color:rgba(255,255,255,.55);
+  font-weight:600;
+}
+
+/* ===========================
+   UTILITY WARNING
+=========================== */
+
+.utility-warning{
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+
+  background:rgba(255,59,48,.12);
+  border:1px solid rgba(255,59,48,.4);
+  border-radius:12px;
+  padding:18px;
+  margin-bottom:20px;
+}
+
+.warn-icon{
+  font-size:24px;
+  flex-shrink:0;
+}
+
+.warn-text{
+  color:rgba(255,255,255,.9);
+  font-size:14px;
+  line-height:1.6;
+}
+
+.utility-applies{
+  margin-bottom:24px;
+}
+
+.ua-label{
+  font-size:12px;
+  color:var(--gold-light);
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+  margin-bottom:10px;
+}
+
+.ua-items{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.ua-item{
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:8px;
+  padding:8px 14px;
+  font-size:13px;
+  font-weight:600;
+  color:#fff;
+}
+
+/* ===========================
+   INSIGHTS
+=========================== */
+
+.insights-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+}
+
+.insight-card{
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.10);
+  border-radius:12px;
+  padding:18px;
+}
+
+.insight-icon{
+  font-size:22px;
+  margin-bottom:8px;
+}
+
+.insight-title{
+  font-size:13px;
+  font-weight:700;
+  color:var(--gold-light);
+  margin-bottom:6px;
+}
+
+.insight-body{
+  font-size:12px;
+  color:rgba(255,255,255,.70);
+  line-height:1.5;
+}
+
+.insights-source{
+  margin-top:14px;
+  font-size:11px;
+  color:rgba(255,255,255,.35);
+  text-align:center;
+}
+
+/* ===========================
+   WHY CHOOSE US
+=========================== */
+
+.why-section{
+  background:rgba(255,255,255,.35);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  border-radius:var(--radius);
+  padding:28px;
+  box-shadow:0 20px 50px rgba(0,0,0,.08);
+}
+
+.why-section h3{
+  font-size:22px;
+  margin-bottom:18px;
+}
+
+.why-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+
+.why-card{
+  background:#fff;
+  border-radius:10px;
+  padding:14px 16px;
+  font-weight:600;
+  font-size:14px;
+  box-shadow:0 6px 18px rgba(0,0,0,.05);
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+
+.contact-section{
+  background:rgba(255,255,255,.35);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  border-radius:var(--radius);
+  padding:28px;
+  box-shadow:0 20px 50px rgba(0,0,0,.08);
+}
+
+.contact-section h4{
+  font-size:20px;
+  margin-bottom:10px;
+}
 
 .address{
   display:inline-block;
 
-  margin-top:10px;
+  margin-top:6px;
 
   background:rgba(255,255,255,.7);
 
@@ -366,27 +678,17 @@ footer .tiny{
   z-index:99999;
 
   animation:pulse 2.2s infinite;
+  transition:transform .2s;
 }
 
-.wh-float img{
-  width:34px;
+.wh-float:hover{
+  transform:scale(1.08);
 }
 
 @keyframes pulse{
-  0%{
-    box-shadow:
-      0 0 0 0 rgba(37,211,102,.6);
-  }
-
-  70%{
-    box-shadow:
-      0 0 0 18px rgba(37,211,102,0);
-  }
-
-  100%{
-    box-shadow:
-      0 0 0 0 rgba(37,211,102,0);
-  }
+  0%{ box-shadow:0 0 0 0 rgba(37,211,102,.6); }
+  70%{ box-shadow:0 0 0 18px rgba(37,211,102,0); }
+  100%{ box-shadow:0 0 0 0 rgba(37,211,102,0); }
 }
 
 /* ===========================
@@ -436,6 +738,7 @@ footer .tiny{
 
   .hero-right{
     width:100%;
+    align-items:center;
   }
 
   .list{
@@ -445,6 +748,18 @@ footer .tiny{
   .dm-btn{
     width:100%;
     max-width:280px;
+  }
+
+  .rates-grid{
+    grid-template-columns:1fr;
+  }
+
+  .insights-grid{
+    grid-template-columns:1fr;
+  }
+
+  .why-grid{
+    grid-template-columns:repeat(2,1fr);
   }
 
   .wh-float{
@@ -457,12 +772,22 @@ footer .tiny{
   .dev-badge{
     position:static;
     display:block;
-    margin:20px auto;
+    margin:20px auto 0;
     width:max-content;
   }
 
   footer{
     justify-content:center;
     text-align:center;
+  }
+
+  .rate-pct{
+    font-size:40px;
+  }
+}
+
+@media(max-width:480px){
+  .why-grid{
+    grid-template-columns:1fr;
   }
 }
