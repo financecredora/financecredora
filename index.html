@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Finance Credora</title>
+  <title>Finance Credora — Card to Cash</title>
   <meta name="description" content="Finance Credora — Card to Cash, Spot Cash or Online Bank Transfer @3%. Instant settlements across India via WhatsApp."/>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="wrap">
+
     <!-- Header -->
     <header class="reveal">
       <div class="brand">
@@ -21,10 +22,10 @@
         </div>
       </div>
       <nav>
-        <a class="dm-btn" href="https://wa.me/9912239929" target="_blank">
-  <img src="https://img.icons8.com/color/48/whatsapp.png" class="dm-icon">
-  DM US ON Whatsapp
-</a>
+        <a class="dm-btn" id="whatsapp-cta" href="#">
+          <img src="https://img.icons8.com/color/48/whatsapp.png" class="dm-icon" alt="WhatsApp">
+          DM US ON WhatsApp
+        </a>
       </nav>
     </header>
 
@@ -44,51 +45,137 @@
         </div>
 
         <div class="list">
-          <div>Credit Card Payments</div>
-          <div>Spot Credit card Withdrawals</div>
-          <div>BBPS Bill Payments</div>
-          <div>Mobile / DTH Recharge</div>
+          <div>💳 Credit Card Payments</div>
+          <div>💵 Spot Credit Card Withdrawals</div>
+          <div>🧾 BBPS Bill Payments</div>
+          <div>📱 Mobile / DTH Recharge</div>
         </div>
 
         <div class="info-row">
           <div class="info">
-            <small class="muted">Important</small>
-            <div>For security, please share your Aadhar Card + PAN Card for verification for first time.
-This prevents misuse, confirms identity, and ensures that every payment is processed securely under your name. ✅</div>
+            <small class="muted">⚠️ Important</small>
+            <div>For security, please share your Aadhar Card + PAN Card for verification for first time. This prevents misuse, confirms identity, and ensures that every payment is processed securely under your name. ✅</div>
           </div>
           <div class="info">
-            <small class="muted">Transaction Limit</small>
+            <small class="muted">💰 Transaction Limit</small>
             <div>Up to ₹2,00,000 per transaction (gateway limits apply).</div>
           </div>
         </div>
       </div>
 
       <aside class="hero-right">
-        <div class="poster">
-          <img src="poster-status.jpg" alt="Finance Credora Poster" onerror="this.style.display='none'">
+        <div class="trust-badge">
+          <span class="trust-num">1000+</span>
+          <span class="trust-label">Trusted Customers</span>
         </div>
+
         <a class="wh-badge" id="wh-badge" href="#">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M20.5 3.5C18.5 1.5 15.8 0.5 12.8 0.5 6.5 0.5 1.4 5.6 1.4 11.9c0 2.1.6 4.1 1.7 5.8L0.4 23.5l6.1-1.7c1.6 0.9 3.5 1.4 5.6 1.4 6.3 0 11.4-5.1 11.4-11.4 0-2.9-1.1-5.5-3.0-7.1z" fill="#fff"/>
-            <path d="M17 14.7c-.4-.2-2.5-1.2-2.9-1.3-.4-.1-.7-.2-1 .2s-1.1 1.3-1.4 1.5c-.2.2-.5.3-.9.1-.8-.4-3-1.1-4.3-2.9-.4-.6.4-.5.9-1.6.1-.2 0-.5-.1-.7-.2-.2-1-2.4-1.4-3.3-.4-.9-.9-.7-1.1-.7H3.9c-.4 0-1 .1-1.5.7C1.9 8  .6 9.2.6 11.7s2 5 2.2 5.3c.2.3 3.8 5.8 9.5 7.9 5.6 2.1 5.6.7 6.6.6 1-.1 3.7-1.5 4.2-4.6.5-3 0-4.5-.9-5z" fill="#25D366"/>
+            <path d="M17 14.7c-.4-.2-2.5-1.2-2.9-1.3-.4-.1-.7-.2-1 .2s-1.1 1.3-1.4 1.5c-.2.2-.5.3-.9.1-.8-.4-3-1.1-4.3-2.9-.4-.6.4-.5.9-1.6.1-.2 0-.5-.1-.7-.2-.2-1-2.4-1.4-3.3-.4-.9-.9-.7-1.1-.7H3.9c-.4 0-1 .1-1.5.7C1.9 8 .6 9.2.6 11.7s2 5 2.2 5.3c.2.3 3.8 5.8 9.5 7.9 5.6 2.1 5.6.7 6.6.6 1-.1 3.7-1.5 4.2-4.6.5-3 0-4.5-.9-5z" fill="#25D366"/>
           </svg>
           WhatsApp 9912239929
         </a>
+
+        <!-- Card Networks -->
+        <div class="networks">
+          <div class="networks-label">We Accept</div>
+          <div class="networks-logos">
+            <span class="net-chip visa">VISA</span>
+            <span class="net-chip rupay">RuPay</span>
+            <span class="net-chip master">MC</span>
+            <span class="net-chip diners">Diners</span>
+          </div>
+        </div>
       </aside>
     </section>
 
+    <div class="divider reveal"></div>
 
+    <!-- Market Rates Section -->
+    <section class="rates-section reveal">
+      <div class="rates-header">
+        <span class="rates-eyebrow">Current Market Charges — This is the Market Standard</span>
+        <h3>Why Our Rates Are Honest</h3>
+      </div>
 
-       <div class="divider reveal"></div>
+      <div class="rates-grid">
+        <div class="rate-card">
+          <div class="rate-range">Above ₹50,000</div>
+          <div class="rate-pct">2.9%</div>
+          <div class="rate-sub">Service Charge</div>
+        </div>
+        <div class="rate-card">
+          <div class="rate-range">Below ₹50,000</div>
+          <div class="rate-pct">3.0%</div>
+          <div class="rate-sub">Service Charge</div>
+        </div>
+      </div>
+
+      <div class="utility-warning">
+        <span class="warn-icon">⚠️</span>
+        <div class="warn-text">
+          <strong>Anyone providing below these charges will get your cards charged with 1% Utility Charges</strong> — even petrol bunks are applicable. Don't risk your cards &amp; credit score for lower charges.
+        </div>
+      </div>
+
+      <div class="utility-applies">
+        <div class="ua-label">Utility charges apply on:</div>
+        <div class="ua-items">
+          <div class="ua-item">⛽ Petrol Bunks</div>
+          <div class="ua-item">⚡ Electricity</div>
+          <div class="ua-item">💧 Water</div>
+          <div class="ua-item">📱 Mobile</div>
+          <div class="ua-item">+ More</div>
+        </div>
+      </div>
+
+      <!-- Market Insights -->
+      <div class="insights-grid">
+        <div class="insight-card">
+          <div class="insight-icon">₹</div>
+          <div class="insight-title">RBI Guidelines</div>
+          <div class="insight-body">MCC Based Transactions and cash-like transactions may attract additional charges from card issuers.</div>
+        </div>
+        <div class="insight-card">
+          <div class="insight-icon">🏭</div>
+          <div class="insight-title">Industry Practice</div>
+          <div class="insight-body">2.9% – 3% is the standard service charge for card to cash transactions across India.</div>
+        </div>
+        <div class="insight-card">
+          <div class="insight-icon">📊</div>
+          <div class="insight-title">Market Reality</div>
+          <div class="insight-body">Transactions below market rates may lead to utility charges of up to 1% by card issuers.</div>
+        </div>
+      </div>
+      <div class="insights-source">Sources: RBI.org.in | CardNetworks.com | Industry Reports 2024</div>
+    </section>
+
+    <div class="divider reveal"></div>
+
+    <!-- Why Choose Us -->
+    <section class="why-section reveal">
+      <h3>Why Choose Finance Credora?</h3>
+      <div class="why-grid">
+        <div class="why-card">✅ Best Market Rates</div>
+        <div class="why-card">⚡ Instant Settlement</div>
+        <div class="why-card">🔒 No Hidden Charges</div>
+        <div class="why-card">🛡️ 100% Secure Transactions</div>
+        <div class="why-card">🇮🇳 PAN India Service</div>
+        <div class="why-card">📞 WhatsApp Support</div>
+      </div>
+    </section>
+
+    <div class="divider reveal"></div>
 
     <!-- Contact -->
-    <section class="reveal">
+    <section class="contact-section reveal">
       <h4>Contact</h4>
       <div class="address">
         Finance Credora Private Limited<br>
         5th Line, Gunturvari Thota, Kothapeta, Guntur, Andhra Pradesh 522001
       </div>
-      <div style="margin-top:8px">
+      <div style="margin-top:10px">
         <strong>Email:</strong> <a href="mailto:financecredora@gmail.com">financecredora@gmail.com</a><br>
         <strong>Phone:</strong> <a href="tel:+919912239929">9912239929</a>
       </div>
@@ -98,17 +185,20 @@ This prevents misuse, confirms identity, and ensures that every payment is proce
       <div class="tiny muted">© <span id="year"></span> Finance Credora Private Limited — All rights reserved</div>
       <div class="tiny muted">We provide services all over India via WhatsApp</div>
     </footer>
-  </div>
 
-  <!-- Floating WhatsApp button -->
+  </div><!-- /.wrap -->
+
+  <!-- Dev Badge (INSIDE body, before closing tag) -->
+  <div class="dev-badge">Developed by Hari Vejandla</div>
+
+  <!-- Floating WhatsApp -->
   <a id="wh-float" class="wh-float" href="#" aria-label="Chat on WhatsApp">
     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
       <path d="M20.5 3.5C18.5 1.5 15.8 0.5 12.8 0.5 6.5 0.5 1.4 5.6 1.4 11.9c0 2.1.6 4.1 1.7 5.8L0.4 23.5l6.1-1.7c1.6 0.9 3.5 1.4 5.6 1.4 6.3 0 11.4-5.1 11.4-11.4 0-2.9-1.1-5.5-3.0-7.1z" fill="#fff"/>
-      <path d="M17 14.7c-.4-.2-2.5-1.2-2.9-1.3-.4-.1-.7-.2-1 .2s-1.1 1.3-1.4 1.5c-.2.2-.5.3-.9.1-.8-.4-3-1.1-4.3-2.9-.4-.6.4-.5.9-1.6.1-.2 0-.5-.1-.7-.2-.2-1-2.4-1.4-3.3-.4-.9-.9-.7-1.1-.7H3.9c-.4 0-1 .1-1.5.7C1.9 8  .6 9.2.6 11.7s2 5 2.2 5.3c.2.3 3.8 5.8 9.5 7.9 5.6 2.1 5.6.7 6.6.6 1-.1 3.7-1.5 4.2-4.6.5-3 0-4.5-.9-5z" fill="#25D366"/>
+      <path d="M17 14.7c-.4-.2-2.5-1.2-2.9-1.3-.4-.1-.7-.2-1 .2s-1.1 1.3-1.4 1.5c-.2.2-.5.3-.9.1-.8-.4-3-1.1-4.3-2.9-.4-.6.4-.5.9-1.6.1-.2 0-.5-.1-.7-.2-.2-1-2.4-1.4-3.3-.4-.9-.9-.7-1.1-.7H3.9c-.4 0-1 .1-1.5.7C1.9 8 .6 9.2.6 11.7s2 5 2.2 5.3c.2.3 3.8 5.8 9.5 7.9 5.6 2.1 5.6.7 6.6.6 1-.1 3.7-1.5 4.2-4.6.5-3 0-4.5-.9-5z" fill="#25D366"/>
     </svg>
   </a>
 
   <script src="script.js"></script>
 </body>
-  <div class="dev-badge">Developed by Hari Vejandla</div>
 </html>
