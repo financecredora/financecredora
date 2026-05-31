@@ -1,132 +1,210 @@
-// ===============================
+// =====================================
 // Finance Credora - script.js
-// ===============================
+// =====================================
 
-// Wait until page fully loads
 document.addEventListener("DOMContentLoaded", () => {
 
-  // =====================================
-  // Auto Copyright Year
-  // =====================================
-  const yearEl = document.getElementById("year");
+```
+// ===============================
+// Auto Year
+// ===============================
+const yearElement = document.getElementById("year");
 
-  if (yearEl) {
-    yearEl.textContent = new Date().getFullYear();
-  }
+if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+}
 
-  // =====================================
-  // WhatsApp Configuration
-  // =====================================
-  const phone = "919912239929";
+// ===============================
+// WhatsApp Configuration
+// ===============================
+const phone = "919912239929";
 
-  const message =
+const message =
     "Hello Finance Credora! I would like to know more about your services.";
 
-  const whatsappLink =
+const whatsappLink =
     `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
 
-  // =====================================
-  // Apply WhatsApp Link to Buttons
-  // =====================================
-  const whatsappButtons = [
+// ===============================
+// Apply WhatsApp Link to Buttons
+// ===============================
+const whatsappButtons = [
     "whatsapp-cta",
     "wh-badge",
     "wh-float"
-  ];
+];
 
-  whatsappButtons.forEach(id => {
-    const element = document.getElementById(id);
+whatsappButtons.forEach(id => {
 
-    if (element) {
-      element.href = whatsappLink;
-      element.target = "_blank";
-      element.rel = "noopener noreferrer";
+    const button = document.getElementById(id);
+
+    if (button) {
+
+        button.href = whatsappLink;
+
+        button.target = "_blank";
+
+        button.rel = "noopener noreferrer";
     }
-  });
 
-  // =====================================
-  // Reveal On Scroll Animation
-  // =====================================
-  const revealElements =
+});
+
+// ===============================
+// Reveal On Scroll Animation
+// ===============================
+const revealElements =
     document.querySelectorAll(".reveal");
 
-  const observer = new IntersectionObserver(
-    (entries, observer) => {
+const observer =
+    new IntersectionObserver(
 
-      entries.forEach(entry => {
+        (entries) => {
 
-        if (entry.isIntersecting) {
+            entries.forEach(entry => {
 
-          entry.target.classList.add("show");
+                if (entry.isIntersecting) {
 
-          observer.unobserve(entry.target);
+                    entry.target.classList.add("show");
+
+                    observer.unobserve(entry.target);
+                }
+
+            });
+
+        },
+
+        {
+            threshold: 0.12
         }
 
-      });
+    );
 
-    },
-    {
-      threshold: 0.12
-    }
-  );
+revealElements.forEach(element => {
+    observer.observe(element);
+});
 
-  revealElements.forEach(el => {
-    observer.observe(el);
-  });
+// ===============================
+// Hero Smooth Entrance
+// ===============================
+const hero =
+    document.querySelector(".hero");
 
-  // =====================================
-  // Smooth Fade-In for Hero Section
-  // =====================================
-  const hero = document.querySelector(".hero");
+if (hero) {
 
-  if (hero) {
     hero.style.opacity = "0";
     hero.style.transform = "translateY(20px)";
 
     setTimeout(() => {
-      hero.style.transition =
-        "all 0.8s ease";
 
-      hero.style.opacity = "1";
-      hero.style.transform = "translateY(0)";
-    }, 200);
-  }
+        hero.style.transition =
+            "all 0.8s ease";
 
-  // =====================================
-  // Poster Image Fallback
-  // =====================================
-  const poster =
+        hero.style.opacity = "1";
+
+        hero.style.transform =
+            "translateY(0)";
+
+    }, 150);
+
+}
+
+// ===============================
+// Poster Image Fallback
+// ===============================
+const posterImage =
     document.querySelector(".poster img");
 
-  if (poster) {
+if (posterImage) {
 
-    poster.addEventListener("error", () => {
+    posterImage.addEventListener(
+        "error",
+        () => {
 
-      poster.src =
-        "https://via.placeholder.com/400x550?text=Finance+Credora";
+            posterImage.src =
+                "bg-financecredora.jpg";
 
-    });
+        }
+    );
 
-  }
+}
 
-  // =====================================
-  // Floating WhatsApp Hover Effect
-  // =====================================
-  const floatBtn =
+// ===============================
+// Floating WhatsApp Hover Effect
+// ===============================
+const floatingButton =
     document.getElementById("wh-float");
 
-  if (floatBtn) {
+if (floatingButton) {
 
-    floatBtn.addEventListener("mouseenter", () => {
-      floatBtn.style.transform =
-        "scale(1.08)";
-    });
+    floatingButton.addEventListener(
+        "mouseenter",
+        () => {
 
-    floatBtn.addEventListener("mouseleave", () => {
-      floatBtn.style.transform =
-        "scale(1)";
-    });
+            floatingButton.style.transform =
+                "scale(1.08)";
 
-  }
+        }
+    );
+
+    floatingButton.addEventListener(
+        "mouseleave",
+        () => {
+
+            floatingButton.style.transform =
+                "scale(1)";
+
+        }
+    );
+
+}
+
+// ===============================
+// Copy Phone Number on Double Click
+// ===============================
+const phoneLinks =
+    document.querySelectorAll(
+        'a[href^="tel:"]'
+    );
+
+phoneLinks.forEach(link => {
+
+    link.addEventListener(
+        "dblclick",
+        async () => {
+
+            try {
+
+                await navigator.clipboard.writeText(
+                    "9912239929"
+                );
+
+                alert(
+                    "Phone number copied successfully!"
+                );
+
+            } catch (error) {
+
+                console.log(error);
+
+            }
+
+        }
+    );
+
+});
+
+// ===============================
+// Console Branding
+// ===============================
+console.log(
+    "%cFinance Credora",
+    "color:#25D366;font-size:20px;font-weight:bold;"
+);
+
+console.log(
+    "%cDeveloped by Hari Vejandla",
+    "color:#0b6df0;font-size:14px;"
+);
+```
 
 });
