@@ -791,3 +791,156 @@ footer .tiny{
     grid-template-columns:1fr;
   }
 }
+
+/* ===========================
+   POSTER-ALIGNED ADDITIONS
+=========================== */
+
+.pvt-ltd {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.hero-sub {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  color: var(--accent);
+  margin-top: 4px;
+  text-transform: uppercase;
+}
+
+/* Standard Market Prices Banner */
+.standard-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: rgba(34, 197, 94, .15);
+  border: 2px solid rgba(34, 197, 94, .5);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 20px;
+}
+
+.std-check {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.std-title {
+  font-size: 15px;
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.std-title strong {
+  color: #4ade80;
+  font-size: 16px;
+}
+
+.std-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.std-points span {
+  background: rgba(34, 197, 94, .2);
+  border: 1px solid rgba(34, 197, 94, .4);
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #86efac;
+}
+
+/* No-circle utility warning icon */
+.warn-no-icon {
+  flex-shrink: 0;
+}
+
+.no-circle {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: rgba(255,59,48,.2);
+  border: 3px solid rgba(255,59,48,.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  font-size: 13px;
+  font-weight: 900;
+  color: #ff6b6b;
+  text-align: center;
+  line-height: 1.1;
+  position: relative;
+}
+
+.no-circle::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 80%;
+  height: 3px;
+  background: rgba(255,59,48,.8);
+  transform: translate(-50%, -50%) rotate(-45deg);
+  border-radius: 2px;
+}
+
+.no-circle span {
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.warn-sub {
+  margin-top: 8px;
+  display: inline-block;
+  background: rgba(255,59,48,.25);
+  border: 1px solid rgba(255,59,48,.5);
+  border-radius: 20px;
+  padding: 3px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #ff9999;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+
+/* UA footer note */
+.ua-footer {
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  color: rgba(255,255,255,.8);
+}
+
+/* PAN India chip in hero */
+.pan-india {
+  width: 100%;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  background: rgba(255,255,255,.8);
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.06);
+}
+
+/* Mobile adjustments for new elements */
+@media(max-width:768px){
+  .standard-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .std-points {
+    justify-content: center;
+  }
+  .warn-no-icon {
+    align-self: center;
+  }
+}
