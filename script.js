@@ -1,134 +1,183 @@
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", function () {
 
-    // Auto Year
-    const year = document.getElementById("year");
+    /* =================================
+       CURRENT YEAR
+    ================================= */
 
-    if (year) {
-        year.textContent = new Date().getFullYear();
+    const yearElement = document.getElementById("year");
+
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
     }
 
-    // WhatsApp Configuration
+
+    /* =================================
+       WHATSAPP
+    ================================= */
+
     const phone = "919912239929";
 
     const message =
-        "Hello Finance Credora! I would like to know more about your services.";
+        "Hello Finance Credora! I would like to know more about your Card to Cash services.";
 
-    const whatsappLink =
-        `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+    const whatsappURL =
+        "https://wa.me/" +
+        phone +
+        "?text=" +
+        encodeURIComponent(message);
 
-    // Apply WhatsApp Link to All Buttons
-    const whatsappButtons = [
-        "whatsapp-cta",
-        "wh-badge",
-        "wh-float"
-    ];
 
-    whatsappButtons.forEach(id => {
+    document.querySelectorAll(".wa-link").forEach(function (button) {
 
-        const button = document.getElementById(id);
+        button.setAttribute("href", whatsappURL);
 
-        if (button) {
+        button.setAttribute("target", "_blank");
 
-            button.href = whatsappLink;
-
-            button.target = "_blank";
-
-            button.rel = "noopener noreferrer";
-        }
+        button.setAttribute("rel", "noopener noreferrer");
 
     });
 
-    // Reveal Animation
+
+    /* =================================
+       REVEAL ANIMATION
+    ================================= */
+
     const revealElements =
         document.querySelectorAll(".reveal");
 
-    const observer =
-        new IntersectionObserver((entries) => {
 
-            entries.forEach(entry => {
+    if ("IntersectionObserver" in window) {
 
-                if (entry.isIntersecting) {
+        const observer =
+            new IntersectionObserver(
+                function (entries, observer) {
 
-                    entry.target.classList.add("show");
+                    entries.forEach(function (entry) {
 
-                    observer.unobserve(entry.target);
+                        if (entry.isIntersecting) {
 
+                            entry.target.classList.add("show");
+
+                            observer.unobserve(entry.target);
+
+                        }
+
+                    });
+
+                },
+                {
+                    threshold:0.12
                 }
+            );
 
-            });
 
-        }, {
-            threshold: 0.12
+        revealElements.forEach(function (element) {
+
+            observer.observe(element);
+
         });
 
-    revealElements.forEach(element => {
-        observer.observe(element);
-    });
+    } else {
 
-    // Poster Fallback Image
+        revealElements.forEach(function (element) {
+
+            element.classList.add("show");
+
+        });
+
+    }
+
+
+    /* =================================
+       WHATSAPP FLOATING BUTTON
+    ================================= */
+
+    const floatingWhatsApp =
+        document.getElementById("wh-float");
+
+
+    if (floatingWhatsApp) {
+
+        floatingWhatsApp.addEventListener(
+            "mouseenter",
+            function () {
+
+                floatingWhatsApp.style.transform =
+                    "scale(1.1)";
+
+            }
+        );
+
+
+        floatingWhatsApp.addEventListener(
+            "mouseleave",
+            function () {
+
+                floatingWhatsApp.style.transform =
+                    "scale(1)";
+
+            }
+        );
+
+    }
+
+
+    /* =================================
+       PHONE NUMBER CLICK
+    ================================= */
+
+    const phoneNumber =
+        document.querySelector(".phone-number");
+
+
+    if (phoneNumber) {
+
+        phoneNumber.addEventListener(
+            "click",
+            function (event) {
+
+                event.preventDefault();
+
+                window.open(
+                    whatsappURL,
+                    "_blank",
+                    "noopener,noreferrer"
+                );
+
+            }
+        );
+
+    }
+
+
+    /* =================================
+       POSTER IMAGE FALLBACK
+    ================================= */
+
     const poster =
         document.querySelector(".poster img");
 
+
     if (poster) {
 
-        poster.addEventListener("error", () => {
+        poster.addEventListener(
+            "error",
+            function () {
 
-            poster.src = "bg-financecredora.jpg";
+                poster.style.display = "none";
 
-        });
-
-    }
-
-    // Floating WhatsApp Hover Effect
-    const floatingButton =
-        document.getElementById("wh-float");
-
-    if (floatingButton) {
-
-        floatingButton.addEventListener("mouseenter", () => {
-
-            floatingButton.style.transform =
-                "scale(1.08)";
-
-        });
-
-        floatingButton.addEventListener("mouseleave", () => {
-
-            floatingButton.style.transform =
-                "scale(1)";
-
-        });
+            }
+        );
 
     }
 
-    // Logo Click -> Scroll To Top
-    const logo =
-        document.querySelector(".logo");
 
-    if (logo) {
-
-        logo.style.cursor = "pointer";
-
-        logo.addEventListener("click", () => {
-
-            window.scrollTo({
-                top: 0,
-                behavior: "smooth"
-            });
-
-        });
-
-    }
-
-    // Console Branding
-    console.log(
-        "%cFinance Credora",
-        "color:#25D366;font-size:20px;font-weight:bold;"
-    );
+    /* =================================
+       CONSOLE
+    ================================= */
 
     console.log(
-        "%cDeveloped by Hari Vejandla",
-        "color:#0b6df0;font-size:14px;"
+        "Finance Credora website loaded successfully."
     );
 
 });
