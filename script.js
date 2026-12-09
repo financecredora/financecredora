@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const phone = "919912239929";
 
     const message =
-        "Hello Finance Credora! I would like to know more about your Card to Cash services.";
+        "Hello Finance Credora!;
 
     const whatsappURL =
         "https://wa.me/" +
